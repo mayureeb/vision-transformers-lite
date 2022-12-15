@@ -1,0 +1,31 @@
+{
+  "data": {
+    "dataset": "cifar10",
+    "data_root": "data",
+    "batch_size": 128,
+    "num_workers": 4,
+    "augment": true
+  },
+  "model": {
+    "model_type": "vit",
+    "img_size": 32,
+    "patch_size": 4,
+    "in_chans": 3,
+    "num_classes": 10,
+    "embed_dim": 128,
+    "depth": 4,
+    "num_heads": 4,
+    "mlp_ratio": 2.0,
+    "dropout": 0.1
+  },
+  "train": {
+    "epochs": 10,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "device": "auto",
+    "out_dir": "experiments",
+    "run_name": "vit_tiny_cifar10_cfg",
+    "seed": 42,
+    "save_every": 0
+  }
+}
